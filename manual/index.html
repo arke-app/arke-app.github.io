@@ -187,12 +187,12 @@ nav.top a:not(.home):hover, nav.top a[aria-current] { color: var(--neon); }
     <span class="eyebrow">User manual · iPhone and Android · Encrypted chat</span>
   </div>
   <h1>Arke Manual</h1>
-  <p class="lede">Arke is an encrypted group chat with more ways to talk: as a text message, over the internet and from phone to phone over Bluetooth and Wi-Fi, and over a Meshtastic® radio. Each chat has a tab for each way — SMS, Data and Mesh — and what you write in a tab goes only that way. More ways mean more chances to get through — but no way is a promise. Whatever the way, only people in the chat can read the messages. iPhone and Android phones can be in the same chat.</p>
+  <p class="lede">Arke is an encrypted group chat with more ways to talk: as a text message, over the internet and from phone to phone over Bluetooth and Wi-Fi, and over a Meshtastic® radio. Each chat has a tab for each way — Data, Nearby, SMS and Mesh — and what you write in a tab goes only that way. More ways mean more chances to get through — but no way is a promise. Whatever the way, only people in the chat can read the messages. iPhone and Android phones can be in the same chat.</p>
 
   <div class="tour">
     <video controls preload="metadata" poster="img/poster.jpg?v=23" src="../media/Arke-Tour.mp4?v=23"></video>
     <img class="print-only" src="img/poster.jpg?v=23" alt="Opening frame of the Arke video tour">
-    <p>Video tour, about 5½ minutes, narrated. It starts a chat, invites people with a QR code, and shows the safety code, the four tabs, the map (how everyone is, pins, a meeting point, trails, the last known place), offline maps, the radio, phones helping each other and how Arke keeps you safe from scams.</p>
+    <p>Video tour, about 6 minutes, narrated. It starts a chat, invites people with a QR code, and shows the safety code, the four tabs and when to use each, the map (how everyone is, pins, a meeting point, trails, the last known place), offline maps, the radio and voice on it, phones helping each other and how Arke keeps you safe from scams.</p>
   </div>
 </header>
 
@@ -262,14 +262,14 @@ nav.top a:not(.home):hover, nav.top a[aria-current] { color: var(--neon); }
       <h2><span class="num">02</span>Networks and tabs</h2>
       <div class="pair">
         <div>
-          <p class="intro">At the top of the chat list, <strong>Networks</strong> shows four icons: SMS, Internet, Nearby and Radio. Their colour says which work right now.</p>
+          <p class="intro">At the top of the chat list, <strong>Networks</strong> shows four icons, in the same order as a chat’s tabs: Internet, Nearby, SMS and Radio. Their colour says which work right now.</p>
           <p><span class="dot ok"></span>Green: working now. <span class="dot warn"></span>Orange: waiting, for example no phones in range yet. <span class="dot off"></span>Grey: not available, for example no number in Settings for SMS. An icon that’s struck through is switched off.</p>
-          <p><strong>Each chat has four tabs</strong>, in a row just under its name, in the same order as the networks above the chat list. Tap one, or swipe sideways across the messages: the next tab comes in under your finger. Past the first or the last it springs back (the back arrow leaves the chat).</p>
+          <p><strong>Each chat has four tabs</strong>, in a row just under its name: <strong>Data · Nearby · SMS · Mesh</strong>, the everyday one first, then the ones for when it’s gone. Tap one, or swipe sideways across the messages: the next tab comes in under your finger. In <strong>Data</strong>, a swipe to the right takes you back to your chats; past Mesh it springs back.</p>
           <ul>
-            <li><strong>SMS</strong> (💬): text messages. Send opens your messages app with the message as a sealed link. Text and your location only.</li>
             <li><strong>Data</strong> (📶): the internet only. Text, photos, files, voice messages and your location.</li>
             <li><strong>Nearby</strong> (📱): phones nearby, over Bluetooth and Wi-Fi, with no network at all. Text, photos, files, voice messages and your location (chapter 07).</li>
-            <li><strong>Mesh</strong> (📡): the Meshtastic radio. Short text and your location.</li>
+            <li><strong>SMS</strong> (💬): text messages. Send opens your messages app with the message as a sealed link. Text and your location only.</li>
+            <li><strong>Mesh</strong> (📡): the Meshtastic radio. Short text, your location, and voice messages of up to 5 seconds (chapter 09).</li>
           </ul>
           <p>A tab shows only its own messages, and what you write in it goes only its way. Each tab keeps its own draft. When a message comes in on another tab, that tab’s icon blinks with a number until you open it. A chat opens on the tab where a new message came in; otherwise on the tab you used last. The tab the latest message from someone else came into stays brighter than the other closed ones, so you know where to answer. The map, statuses (OK, Danger, Help) and pins belong to the whole chat: they show in every tab. If a tab can’t send right now (its network off, no number for SMS, nobody else with a number, no radio linked), it says why just under the tabs. What you write in a tab stays on its network: a Nearby message doesn’t go up to the internet, and an internet one doesn’t go to phones nearby. Statuses, pins and “joined” go every way. An SMS that someone opens in Arke is passed on to the rest of the chat over the internet (chapter 06), and Mesh messages that reach a phone another way go on to its radio (chapter 09); they always show in the tab they were written in.</p>
           <p>In the chat list, each chat shows its latest message; when it’s from someone else, a small icon at the end says how it came in: 💬 SMS, internet, a phone nearby or the radio. A map icon 🗺 means it’s something for the map: a location, an area, how someone is, or a pin.</p>
@@ -277,9 +277,22 @@ nav.top a:not(.home):hover, nav.top a[aria-current] { color: var(--neon); }
           <p>Tap the icons for the <strong>Networks</strong> page, with each network in words. Touch and hold a network there to switch it off or on, for example to test a single network or to save battery.</p>
         </div>
         <figure>
-          <img src="img/chats.jpg" alt="Chat list: the Networks row with SMS, Internet, Nearby and Radio icons, and the Family chat with 4 unread messages" loading="lazy">
+          <img src="img/chats.jpg" alt="Chat list: the Networks row with Internet, Nearby, SMS and Radio icons, and the Family chat with 4 unread messages" loading="lazy">
           <figcaption>Networks above your chats. The Family chat has 4 unread messages.</figcaption>
         </figure>
+      </div>
+      <h3>Why four tabs, and which one when</h3>
+      <p>In an emergency each network fails in its own way: the internet can stop while text messages still go, or everything can stop while people are only a few metres apart. So Arke doesn’t guess: <strong>you choose the way</strong>, by choosing the tab. What you write in a tab goes only that way and stays there, so you always know how a message travelled, and the radio and text messages aren’t spent on everyday chat. Some examples:</p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Tab</th><th>Use it when…</th><th>For example</th></tr></thead>
+          <tbody>
+            <tr><td><strong>Data</strong></td><td>There’s internet, over Wi-Fi or mobile data: every day.</td><td>Photos, files and voice messages with the family. Most of the time it’s the only tab you need.</td></tr>
+            <tr><td><strong>Nearby</strong></td><td>There’s no network at all, but people are close.</td><td>A sports hall used as a shelter after an earthquake: no signal, no internet. Phones with Arke pass messages to each other, a few tens of metres at a time, and carry them on. And if one phone nearby still has internet, it posts your Data messages for you (chapter 07).</td></tr>
+            <tr><td><strong>SMS</strong></td><td>The internet is gone, but there’s still a mobile signal.</td><td>After a storm the masts often run on batteries: mobile data is overloaded or switched off, but text messages still get through. Or someone in another town has signal but no data left. Arke’s SMS keeps the whole group talking, sealed, with your location and the map (Send Map by SMS).</td></tr>
+            <tr><td><strong>Mesh</strong></td><td>There’s nothing at all, and people are kilometres away.</td><td>A village cut off with the masts down for days: with a Meshtastic radio in each house (and one on a hill), messages hop radio to radio for kilometres. Short text, your location, pins, and a few seconds of voice.</td></tr>
+          </tbody>
+        </table>
       </div>
       <div class="table-wrap">
         <table>
@@ -292,6 +305,21 @@ nav.top a:not(.home):hover, nav.top a[aria-current] { color: var(--neon); }
           </tbody>
         </table>
       </div>
+      <h3 id="sensors">Bluetooth and location: on only while a chat is open, unless you lock them</h3>
+      <p>Two things in Arke use the phone’s sensors: <strong>phones nearby</strong> (Bluetooth and Wi-Fi, to find other Arke phones) and <strong>Share My Location</strong> (the GPS). Both run <strong>only while a chat is open</strong>: leave the chats or lock the screen and they stop. That saves the battery, and your place goes to the chat only while you’re looking at it. When you need one to keep going, you lock it with <strong>🔒</strong>, chat by chat.</p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th></th><th>Normally</th><th>With 🔒</th><th>Where</th></tr></thead>
+          <tbody>
+            <tr><td><strong>📱 Phones nearby</strong></td><td>Only while a chat is open.</td><td>Also outside the chat and with the screen locked: your phone keeps finding Arke phones and carrying messages.</td><td>The chat’s <strong>Nearby</strong> tab → 🔒 in the bar under the tabs.</td></tr>
+            <tr><td><strong>📍 Your location</strong></td><td>Shared only while the chat or its map is open (and only if you turned on Share My Location).</td><td>Keeps going to that chat as you move, also outside it and with the screen locked.</td><td>The chat’s map → round button → 🔒 beside <strong>Share My Location</strong>.</td></tr>
+            <tr><td><strong>Every chat at once</strong></td><td colspan="2">The button beside <strong>Chats</strong>: with an open grey lock, tapping it turns 🔒 on everywhere (phones nearby, and your location where you already share it); with an orange lock, it turns 🔒 off everywhere. It never starts sharing your location in a chat where it’s off.</td><td>The chat list, beside <strong>Chats</strong>.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p><strong>How you see it.</strong> The lock is <span class="dot off"></span>open and grey while it’s only while the chat is open, and <span class="dot warn"></span>closed and orange with 🔒. The same small icons show next to each chat’s name in the chat list, on the Nearby tab and on the chat’s map icon, so you always know what is still running.</p>
+      <p><strong>When to lock.</strong> Phones nearby: at an event, a shelter or a blackout, so your phone in your pocket keeps carrying messages for the people around you (chapter 07). Your location: on the way to a meeting point, so the family can follow you without you keeping Arke open (chapter 08). Then unlock it: with 🔒 on, the battery goes faster.</p>
+      <p><strong>On Android</strong>, while any 🔒 is on, Arke keeps running in the background with a notification that says so, and looks for phones in low power with the screen off. <strong>On iPhone</strong>, iOS allows less in the background: with 🔒, Android phones keep reaching it with the screen locked, and your location keeps going. Bluetooth is one for all chats: it stays on while any chat has 🔒. To switch a whole network off, touch and hold it on the Networks page.</p>
     </section>
 
     <!-- 03 -->
@@ -398,8 +426,9 @@ nav.top a:not(.home):hover, nav.top a[aria-current] { color: var(--neon); }
         <div>
           <p class="intro">Open a chat, choose a tab (chapter 02), type a message and tap the <strong>Send</strong> arrow. In the Data and Nearby tabs, the <strong>+</strong> next to the box adds a photo, a file or your location; in SMS and Mesh, <strong>📍</strong> adds your location. Your location goes with the networks you can use right then (💬 📶 📱 📡), so the others know how to reach you.</p>
           <p><strong>@mentions:</strong> type <strong>@</strong> and the people in the chat show above the box; tap one and “@Name” goes in the message, in bold. They’re told you mentioned them.</p>
-          <p>Messages are short, up to 140 bytes: about 140 letters without accents, fewer with accents or emoji. This keeps each message small enough for a single Meshtastic radio packet and a short text message. As you get close, a counter shows how much is left. Photos, files and voice messages go only in the Data and Nearby tabs.</p>
-          <p><strong>Voice messages:</strong> in the Data or Nearby tab, with the box empty, the Send arrow becomes a <strong>🎤</strong>. Tap it and speak, up to one minute (bars move as it hears you); then <strong>↑</strong> sends it and 🗑 throws it away. Like photos, voice messages go only over the internet (Data) or to phones nearby (Nearby), never by SMS or radio. Tap ▶︎ on one to listen.</p>
+          <p>Messages are short, up to 140 bytes: about 140 letters without accents, fewer with accents or emoji. This keeps each message small enough for a single Meshtastic radio packet and a short text message. As you get close, a counter shows how much is left. Photos and files go only in the Data and Nearby tabs; voice messages too, except short ones on the radio, in Mesh (chapter 09).</p>
+          <p><strong>Voice messages:</strong> in the Data or Nearby tab, with the box empty, the Send arrow becomes a <strong>🎤</strong>. Tap it and speak, up to one minute (bars move as it hears you); then <strong>↑</strong> sends it and 🗑 throws it away. Like photos, these go only over the internet (Data) or to phones nearby (Nearby), never by SMS. Tap ▶︎ on one to listen.</p>
+          <p><strong>Voice on the radio:</strong> in the <strong>Mesh</strong> tab the 🎤 records up to <strong>5 seconds</strong>, made small enough for the Meshtastic radio. It sounds like a digital walkie-talkie, but you understand it. See chapter 09.</p>
           <p><strong>From Photos or another app:</strong> Share → <strong>Arke</strong>, then pick the chat. Up to 10 photos at once go straight to the chat’s Data tab; on iPhone, a link or a short text goes as a message.</p>
           <p><strong>Bubble colours:</strong> in Data, yours are in the colour you chose in Settings. In SMS, yours are bluish grey and the ones you receive light grey. In Mesh, yours are Meshtastic green and the ones you receive pale green.</p>
           <ul>
@@ -484,6 +513,7 @@ nav.top a:not(.home):hover, nav.top a[aria-current] { color: var(--neon); }
         <li><strong>Every Arke phone is a carrier.</strong> It keeps every sealed message it meets, from any chat, and hands it to every Arke phone it meets later. A message can walk across town in a neighbour’s pocket.</li>
         <li>Carried messages expire after <strong>48 hours</strong>. Each phone carries up to 500 messages, dropping the oldest first.</li>
         <li><strong>No internet? A phone nearby can post it for you.</strong> A message in the Data tab that’s waiting for the internet is also handed, still sealed, to Arke phones nearby. One in the same chat posts it to the internet relay; a stranger’s phone does it only if its owner turned on <strong>Pass On for Others</strong> (chapter 10). Either way the other phone can’t open it.</li>
+        <li><strong>And the answers come back.</strong> For 15 minutes after posting for you, that phone brings the chat’s new messages back to the phones around it, still sealed: the answers and the delivery ticks reach you while you’re near it. Your message shows <em>Posted for you by …</em>, and the others see <em>posted by …</em> (a stranger’s phone can’t say who it is: it can’t read the chat).</li>
         <li>On iPhone, messages pass between iPhones while Arke is open (with 🔒, Android phones keep reaching it with the screen locked). On Android, with 🔒, Arke keeps running in the background with a notification, looking for phones in low power with the screen off to save the battery.</li>
       </ul>
     </section>
@@ -547,6 +577,16 @@ nav.top a:not(.home):hover, nav.top a[aria-current] { color: var(--neon); }
             <li>Tap <strong>Set Up for Arke</strong>: Arke sets the region for your country (you can change it), a mode and a channel for its encrypted messages.</li>
           </ol>
           <p>When the radio is ready, the Radio icon turns green and Arke shows the radio’s own name. Arke reconnects to it whenever it’s in range. Messages written in the <strong>Mesh</strong> tab go out on it sealed, and Mesh messages that reach your phone other ways are passed on to the radio too. Other tabs’ messages stay off the radio, to save its airtime.</p>
+          <h3>Voice on the radio</h3>
+          <p>In the <strong>Mesh</strong> tab, with the box empty, tap <strong>🎤</strong> and speak: up to <strong>5 seconds</strong>, enough for “We’re at the school gym, Rui is hurt.” Tap <strong>↑</strong> to send it.</p>
+          <ul>
+            <li><strong>Why so short.</strong> A radio packet carries about 230 bytes, and the radio may only be on the air a small part of the time (in Europe, 10%). Arke codes your voice with <strong>Codec2</strong>, a codec made for radio: 700 bits a second, so 5 seconds are 500 bytes, sent as <strong>3 radio packets</strong>. A minute-long voice message from the Data tab would need over 700.</li>
+            <li><strong>How it sounds.</strong> Like a digital walkie-talkie: a bit robotic, but clear enough to understand. Speak close to the phone, slowly, in a quiet place.</li>
+            <li><strong>Sealed, like everything in Arke.</strong> The message and each of its parts are encrypted with the chat key.</li>
+            <li><strong>It plays when every part is here.</strong> Until then the bubble shows “1 of 3 parts — comes over the radio”. If a part is lost, it stays incomplete; send it again or type instead.</li>
+            <li><strong>It reaches the others too.</strong> A phone with a radio that gets it passes it on to the internet, so people in the chat without a radio hear it too. Phones with older versions of Arke show it as a file.</li>
+            <li><strong>Use it when it matters.</strong> Each voice message keeps the radio network busy for a few seconds, more where radios repeat it. For everyday messages, text is lighter.</li>
+          </ul>
           <h3>Radio chats</h3>
           <p><strong>✎ → New Radio Chat</strong> makes a chat on an ordinary Meshtastic channel, so you can talk with people who use the Meshtastic app or a radio with a keyboard (like a T-Deck). These messages aren’t end-to-end encrypted: on the open channel anyone nearby with Meshtastic can read them; on a private channel, only radios with its key.</p>
           <div class="note"><p><strong>Licensed (amateur radio) mode.</strong> Amateur radio rules don’t allow encrypted messages, so Arke doesn’t send its sealed messages on a radio in that mode, and says so. Plain-text radio chats still work.</p></div>
@@ -637,11 +677,11 @@ nav.top a:not(.home):hover, nav.top a[aria-current] { color: var(--neon); }
             <tr><td>Join a chat</td><td>✎ → Join a Chat → Scan QR Code, or tap the invite link</td></tr>
             <tr><td>Join from copied text</td><td>✎ → Join a Chat → Paste</td></tr>
             <tr><td>Send</td><td>Type → arrow</td></tr>
-            <tr><td>Choose how a message goes</td><td>The tabs under the chat’s name: SMS, Data, Nearby or Mesh (or swipe sideways)</td></tr>
+            <tr><td>Choose how a message goes</td><td>The tabs under the chat’s name: Data, Nearby, SMS or Mesh (or swipe sideways; from Data, swipe right to go back)</td></tr>
             <tr><td>Mention someone</td><td>Type @ and pick them</td></tr>
             <tr><td>Keep phones nearby on outside the chat</td><td>Nearby tab → 🔒</td></tr>
             <tr><td>Keep sharing your location outside the chat</td><td>Map → round button → 🔒 beside Share My Location</td></tr>
-            <tr><td>🔒 on or off in every chat</td><td>The button beside Chats</td></tr>
+            <tr><td>🔒 on or off in every chat</td><td>The button beside Chats (see <a href="#sensors">Bluetooth and location</a>)</td></tr>
             <tr><td>Send by SMS</td><td>SMS tab → type → Send</td></tr>
             <tr><td>React, reply, forward, edit, delete</td><td>Touch and hold the message</td></tr>
             <tr><td>See where a message went</td><td>Tap your message</td></tr>
@@ -669,7 +709,7 @@ nav.top a:not(.home):hover, nav.top a[aria-current] { color: var(--neon); }
           <p><strong>No promise of delivery.</strong> No app can promise that a message gets through: each way needs something to work — a mobile signal, internet, an Arke phone within Bluetooth or Wi-Fi range, or a radio within reach. When none works, your message waits on the phone and goes out when one does. Don't count on Arke alone: agree with your group beforehand where to meet if nobody can reach anyone.</p>
           <p><strong>Radio rules.</strong> A Meshtastic® radio sends on licence-free bands that have limits by country. Arke sets the radio's region from your country (you can change it) and never raises its power or its airtime limits. If a radio is in licensed (amateur radio) mode, Arke doesn't send its encrypted messages on it, because amateur radio rules don't allow encryption; plain-text radio chats still work.</p>
           <p><strong>Trademarks.</strong> <a href="https://meshtastic.org">Meshtastic®</a> is a registered trademark of Meshtastic LLC. Meshtastic software components are released under various licenses, see <a href="https://github.com/meshtastic">GitHub</a> for details. No warranty is provided - use at your own risk. Arke is not affiliated with or endorsed by the Meshtastic project. Arke contains no Meshtastic code; it talks to the radio over its standard Bluetooth interface.</p>
-          <p><strong>Maps.</strong> Map data © OpenStreetMap contributors (ODbL). Tiles and style by OpenFreeMap, © OpenMapTiles. Maps drawn with MapLibre (BSD licence). All open-source licences are in the app: ⚙︎ Settings → About Arke.</p>
+          <p><strong>Maps.</strong> Map data © OpenStreetMap contributors (ODbL). Tiles and style by OpenFreeMap, © OpenMapTiles. Maps drawn with MapLibre (BSD licence). Voice on the radio uses Codec2 by David Rowe and contributors (GNU LGPL 2.1), as a separate library that can be replaced. All open-source licences are in the app: ⚙︎ Settings → About Arke.</p>
         </div>
         <figure>
           <img src="img/about.jpg" alt="About Arke: emergencies, trademarks and open-source licences" loading="lazy">
