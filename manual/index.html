@@ -207,6 +207,7 @@ nav.top a:not(.home):hover, nav.top a[aria-current] { color: var(--neon); }
       <li><a href="#sms">Text messages</a></li>
       <li><a href="#nearby">Phones nearby</a></li>
       <li><a href="#map">The map</a></li>
+      <li><a href="#plan">Family plan</a></li>
       <li><a href="#radio">Meshtastic radio</a></li>
       <li><a href="#internet">Internet relay</a></li>
       <li><a href="#full">Full Version</a></li>
@@ -248,8 +249,8 @@ nav.top a:not(.home):hover, nav.top a[aria-current] { color: var(--neon); }
           <ul>
             <li><strong>Your Name</strong> and <strong>Your Phone Number</strong>. Without a number, SMS shows as unavailable. Each chat can use another number, or none (chapter 03).</li>
             <li><strong>Appearance</strong>: dark or light; the colour of your messages (green by default) and of received ones (blue by default); <strong>My colour</strong>, the colour of your name and your dot on the map as the others see them (it goes to every chat by itself); names on the map, on or off; and the text size. Arke itself is bluish grey, like its icon.</li>
-            <li><strong>Full Version</strong> (chapter 11).</li>
-            <li><strong>Networks</strong>: the internet relay (chapter 10) and the Meshtastic radio (chapter 09).</li>
+            <li><strong>Full Version</strong> (chapter 12).</li>
+            <li><strong>Networks</strong>: the internet relay (chapter 11) and the Meshtastic radio (chapter 10).</li>
             <li><strong>Offline Maps</strong>: the map's streets kept on the phone (chapter 08).</li>
             <li><strong>About Arke</strong>: the emergency notice, trademarks and open-source licences.</li>
           </ul>
@@ -269,12 +270,12 @@ nav.top a:not(.home):hover, nav.top a[aria-current] { color: var(--neon); }
             <li><strong>Data</strong> (📶): the internet only. Text, photos, files, voice messages and your location.</li>
             <li><strong>SMS</strong> (💬): text messages. Send opens your messages app with the message as a sealed link. Text and your location only.</li>
             <li><strong>Nearby</strong> (📱): phones nearby, over Bluetooth and Wi-Fi, with no network at all. Text, photos, files, voice messages and your location (chapter 07).</li>
-            <li><strong>Mesh</strong> (📡): the Meshtastic radio. Short text, your location, and voice messages of up to 5 seconds (chapter 09).</li>
+            <li><strong>Mesh</strong> (📡): the Meshtastic radio. Short text, your location, and voice messages of up to 5 seconds (chapter 10).</li>
           </ul>
-          <p>A tab shows only its own messages, and what you write in it goes only its way. Each tab keeps its own draft. When a message comes in on another tab, that tab’s icon blinks with a number until you open it. A chat opens on the tab where a new message came in; otherwise on the tab you used last. The tab the latest message from someone else came into stays brighter than the other closed ones, so you know where to answer. The map, statuses (OK, Danger, Help) and pins belong to the whole chat: they show in every tab. If a tab can’t send right now (its network off, no number for SMS, nobody else with a number, no radio linked), it says why just under the tabs. What you write in a tab stays on its network: a Nearby message doesn’t go up to the internet, and an internet one doesn’t go to phones nearby. Statuses, pins and “joined” go every way. An SMS that someone opens in Arke is passed on to the rest of the chat over the internet (chapter 06), and Mesh messages that reach a phone another way go on to its radio (chapter 09); they always show in the tab they were written in.</p>
+          <p>A tab shows only its own messages, and what you write in it goes only its way. Each tab keeps its own draft. When a message comes in on another tab, that tab’s icon blinks with a number until you open it. A chat opens on the tab where a new message came in; otherwise on the tab you used last. The tab the latest message from someone else came into stays brighter than the other closed ones, so you know where to answer. The map, statuses (OK, Danger, Help) and pins belong to the whole chat: they show in every tab. If a tab can’t send right now (its network off, no number for SMS, nobody else with a number, no radio linked), it says why just under the tabs. What you write in a tab stays on its network: a Nearby message doesn’t go up to the internet, and an internet one doesn’t go to phones nearby. Statuses, pins and “joined” go every way. An SMS that someone opens in Arke is passed on to the rest of the chat over the internet (chapter 06), and Mesh messages that reach a phone another way go on to its radio (chapter 10); they always show in the tab they were written in.</p>
           <p>In the chat list, each chat shows its latest message; when it’s from someone else, a small icon at the end says how it came in: 💬 SMS, internet, a phone nearby or the radio. A map icon 🗺 means it’s something for the map: a location, an area, how someone is, or a pin.</p>
           <p><strong>Sensors in the chat list.</strong> Next to a chat’s name, 📱 shows that phones nearby are on, and 📍 that you share your location in that chat. <span class="dot off"></span>Grey: only while the chat is open. <span class="dot warn"></span>Orange: kept on with 🔒, also outside the chat and with the screen locked (chapters 07 and 08). The button beside <strong>Chats</strong> does it for every chat at once: with an open grey lock none is kept on, and tapping it turns 🔒 on everywhere (phones nearby, and your location where you already share it); with an orange lock, tapping it turns 🔒 off everywhere. It never starts sharing your location in a chat where it’s off.</p>
-          <p>Tap the icons for the <strong>Networks</strong> page, with each network in words. <strong>Phones nearby and the Meshtastic radio start off</strong>: searching over Bluetooth costs battery. To switch one on, touch and hold it on the Networks page and confirm with ✓; its icon is no longer struck through. Touch and hold it again to switch it off, for example to test a single network. Linking a radio (chapter 09) switches the radio on by itself.</p>
+          <p>Tap the icons for the <strong>Networks</strong> page, with each network in words. <strong>Phones nearby and the Meshtastic radio start off</strong>: searching over Bluetooth costs battery. To switch one on, touch and hold it on the Networks page and confirm with ✓; its icon is no longer struck through. Touch and hold it again to switch it off, for example to test a single network. Linking a radio (chapter 10) switches the radio on by itself.</p>
         </div>
         <figure>
           <img src="img/chats.jpg" alt="Chat list: the Networks row with Internet, SMS, Nearby and Radio icons, and the Family chat with 4 unread messages" loading="lazy">
@@ -325,7 +326,7 @@ nav.top a:not(.home):hover, nav.top a[aria-current] { color: var(--neon); }
     <!-- 03 -->
     <section class="ch" id="chats">
       <h2><span class="num">03</span>Chats and invites</h2>
-      <p class="intro">A chat is a group of people who share one secret key. Each chat has its own key, so people in one chat can’t read another. The free version has one chat, with no limit on people or messages; the Full Version has as many as you like (chapter 11).</p>
+      <p class="intro">A chat is a group of people who share one secret key. Each chat has its own key, so people in one chat can’t read another. The free version has one chat, with no limit on people or messages; the Full Version has as many as you like (chapter 12).</p>
 
       <h3>Start a chat</h3>
       <div class="pair">
@@ -333,11 +334,11 @@ nav.top a:not(.home):hover, nav.top a[aria-current] { color: var(--neon); }
           <ol class="steps">
             <li>Tap <strong>✎</strong> (top right), then <strong>New Chat</strong>.</li>
             <li>Type a name, for example <em>Neighbours</em>.</li>
-            <li>Under <strong>Internet Relay</strong> you see the server the chat will use (the one in Settings, normally NeedToApp’s). To put this chat on another, tap <strong>Edit</strong> and type it, for example <code>ntfy.sh</code> or your own (chapter 10).</li>
+            <li>Under <strong>Internet Relay</strong> you see the server the chat will use (the one in Settings, normally NeedToApp’s). To put this chat on another, tap <strong>Edit</strong> and type it, for example <code>ntfy.sh</code> or your own (chapter 11).</li>
             <li>Tap <strong>Create</strong>. A new 256-bit key is made on your phone, just for this chat.</li>
             <li>The invite opens straight away (next step).</li>
           </ol>
-          <p>The same menu has <strong>Join a Chat</strong> and <strong>New Radio Chat</strong> (chapter 09). The chat name is only a label: each person can rename their copy without changing anything for the others.</p>
+          <p>The same menu has <strong>Join a Chat</strong> and <strong>New Radio Chat</strong> (chapter 10). Only the person who made the chat can rename it, and the new name goes to everyone in the chat: touch and hold the chat in the list → <strong>Rename</strong>, or chat → ⓘ → Name. <strong>Family Plan</strong> adds your family’s plan to the chat (chapter 09).</p>
         </div>
         <figure>
           <img src="img/newchat.jpg" alt="New Chat sheet with the name Neighbours typed in" loading="lazy">
@@ -364,7 +365,7 @@ nav.top a:not(.home):hover, nav.top a[aria-current] { color: var(--neon); }
       </div>
 
       <h3>Joined by a link: be careful</h3>
-      <p>Scanning a QR code is face to face, so you know who invited you. A link can come from anyone. When you open an invite link, Arke says <strong>“Only join if you know who sent you this link. Arke never asks for codes, passwords or money.”</strong> A chat you joined by a link shows an orange note at the top until you tap <strong>I Know Them</strong>; in it, a message that asks for a code, a PIN, a password, an IBAN, MB WAY or another payment, or that has a web link, gets <strong>“Careful: Arke never asks for codes, passwords or money.”</strong> under it. Arke checks this on your phone only: nothing is sent anywhere. Not sure? Tap <strong>Leave and Block</strong> (chapter 15).</p>
+      <p>Scanning a QR code is face to face, so you know who invited you. A link can come from anyone. When you open an invite link, Arke says <strong>“Only join if you know who sent you this link. Arke never asks for codes, passwords or money.”</strong> A chat you joined by a link shows an orange note at the top until you tap <strong>I Know Them</strong>; in it, a message that asks for a code, a PIN, a password, an IBAN, MB WAY or another payment, or that has a web link, gets <strong>“Careful: Arke never asks for codes, passwords or money.”</strong> under it. Arke checks this on your phone only: nothing is sent anywhere. Not sure? Tap <strong>Leave and Block</strong> (chapter 16).</p>
 
       <h3>Join with a copied link</h3>
       <p>If an invite link can’t be tapped, for example because it was pasted into a note, copy it, then in Arke tap <strong>✎ → Join a Chat → Paste</strong>. An Arke invite in a chat message is underlined: tap it and Arke asks <strong>Join …?</strong> straight away. On iPhone you can also share a link from another app to <strong>Arke</strong> and pick a chat: it goes there as a message.</p>
@@ -378,7 +379,7 @@ nav.top a:not(.home):hover, nav.top a[aria-current] { color: var(--neon); }
       <h3>People and chat info</h3>
       <div class="pair">
         <div>
-          <p>The <strong>people</strong> icon in a chat lists everyone Arke has heard from in it, with how they are and when they were last heard. The <strong>ⓘ</strong> icon opens chat info: invite people, rename the chat, your number in this chat, the numbers that get your SMS (chapter 06), the safety code, the chat’s internet relay server, and <strong>Delete Chat</strong>, which deletes the key and the messages from your phone. Coming back needs a new invite from someone in the chat. <strong>Delete and Block</strong> also keeps that chat’s messages away for good: they aren’t shown or carried, and if its invite comes again, Arke reminds you that you blocked it.</p>
+          <p>The <strong>people</strong> icon in a chat lists everyone Arke has heard from in it, with how they are and when they were last heard. The <strong>ⓘ</strong> icon opens chat info: invite people, rename the chat (if you made it), your number in this chat, the numbers that get your SMS (chapter 06), the safety code, the chat’s internet relay server, and <strong>Delete Chat</strong>, which deletes the key and the messages from your phone. Coming back needs a new invite from someone in the chat. <strong>Delete and Block</strong> also keeps that chat’s messages away for good: they aren’t shown or carried, and if its invite comes again, Arke reminds you that you blocked it.</p>
           <p>Every chat you start or join appears in the list, newest message first, with the number of unread messages. A message only shows up in the chat whose key opens it. On its way it may pass through phones that aren’t in that chat: they carry it but can’t read it.</p>
         </div>
         <figure>
@@ -413,7 +414,7 @@ nav.top a:not(.home):hover, nav.top a[aria-current] { color: var(--neon); }
         <li><strong>Names aren’t verified.</strong> Everyone in a chat shares its key, so anyone in the chat could write under someone else’s name. Recognise people by what they write, and check anything unusual (a request for money, a code) another way, for example by calling them.</li>
         <li><strong>A lost key opens old messages.</strong> The key doesn’t change over time, so someone who gets it later can also read messages they collected earlier. Keep your phone locked.</li>
         <li><strong>Others can tell a message was sent.</strong> Carriers see that a message exists, its size and roughly when it was sent, but not what it says.</li>
-        <li><strong>Radio chats</strong> (chapter 09) are ordinary Meshtastic channel messages, not end-to-end encrypted like your other chats. Each one says so at the top.</li>
+        <li><strong>Radio chats</strong> (chapter 10) are ordinary Meshtastic channel messages, not end-to-end encrypted like your other chats. Each one says so at the top.</li>
       </ul>
       <h3>Check it yourself</h3>
       <p>The part of Arke that seals and opens messages is public: <a href="https://github.com/arke-app/arke-protocol">github.com/arke-app/arke-protocol</a>. It has the whole message format byte by byte, the code the iPhone and Android apps run for it, test messages anyone can check, and this same list of what Arke does and doesn’t protect. You don’t have to take our word for it.</p>
@@ -426,9 +427,9 @@ nav.top a:not(.home):hover, nav.top a[aria-current] { color: var(--neon); }
         <div>
           <p class="intro">Open a chat, choose a tab (chapter 02), type a message and tap the <strong>Send</strong> arrow. In the Data and Nearby tabs, the <strong>+</strong> next to the box adds a photo, a file or your location; in SMS and Mesh, <strong>📍</strong> adds your location. Your location goes with the networks you can use right then (💬 📶 📱 📡), so the others know how to reach you.</p>
           <p><strong>@mentions:</strong> type <strong>@</strong> and the people in the chat show above the box; tap one and “@Name” goes in the message, in bold. They’re told you mentioned them.</p>
-          <p>Messages are short, up to 140 bytes: about 140 letters without accents, fewer with accents or emoji. This keeps each message small enough for a single Meshtastic radio packet and a short text message. As you get close, a counter shows how much is left. Photos and files go only in the Data and Nearby tabs; voice messages too, except short ones on the radio, in Mesh (chapter 09).</p>
+          <p>Messages are short, up to 140 bytes: about 140 letters without accents, fewer with accents or emoji. This keeps each message small enough for a single Meshtastic radio packet and a short text message. As you get close, a counter shows how much is left. Photos and files go only in the Data and Nearby tabs; voice messages too, except short ones on the radio, in Mesh (chapter 10).</p>
           <p><strong>Voice messages:</strong> in the Data or Nearby tab, with the box empty, the Send arrow becomes a <strong>🎤</strong>. Tap it and speak, up to one minute (bars move as it hears you); then <strong>↑</strong> sends it and 🗑 throws it away. Like photos, these go only over the internet (Data) or to phones nearby (Nearby), never by SMS. Tap ▶︎ on one to listen.</p>
-          <p><strong>Voice on the radio:</strong> in the <strong>Mesh</strong> tab the 🎤 records up to <strong>5 seconds</strong>, made small enough for the Meshtastic radio. It sounds like a digital walkie-talkie, but you understand it. See chapter 09.</p>
+          <p><strong>Voice on the radio:</strong> in the <strong>Mesh</strong> tab the 🎤 records up to <strong>5 seconds</strong>, made small enough for the Meshtastic radio. It sounds like a digital walkie-talkie, but you understand it. See chapter 10.</p>
           <p><strong>From Photos or another app:</strong> Share → <strong>Arke</strong>, then pick the chat. Up to 10 photos at once go straight to the chat’s Data tab; on iPhone, a link or a short text goes as a message.</p>
           <p><strong>Bubble colours:</strong> in Data, yours are in the colour you chose in Settings. In SMS, yours are bluish grey and the ones you receive light grey. In Mesh, yours are Meshtastic green and the ones you receive pale green.</p>
           <ul>
@@ -513,7 +514,7 @@ nav.top a:not(.home):hover, nav.top a[aria-current] { color: var(--neon); }
         <li>What you write in the Nearby tab goes only to phones nearby; messages from the other tabs don’t go this way.</li>
         <li><strong>Every Arke phone is a carrier.</strong> It keeps every sealed message it meets, from any chat, and hands it to every Arke phone it meets later. A message can walk across town in a neighbour’s pocket.</li>
         <li>Carried messages expire after <strong>48 hours</strong>. Each phone carries up to 500 messages, dropping the oldest first.</li>
-        <li><strong>No internet? A phone nearby can post it for you.</strong> A message in the Data tab that’s waiting for the internet is also handed, still sealed, to Arke phones nearby. One in the same chat posts it to the internet relay; a stranger’s phone does it only if its owner turned on <strong>Pass On for Others</strong> (chapter 10). Either way the other phone can’t open it.</li>
+        <li><strong>No internet? A phone nearby can post it for you.</strong> A message in the Data tab that’s waiting for the internet is also handed, still sealed, to Arke phones nearby. One in the same chat posts it to the internet relay; a stranger’s phone does it only if its owner turned on <strong>Pass On for Others</strong> (chapter 11). Either way the other phone can’t open it.</li>
         <li><strong>And the answers come back.</strong> For 15 minutes after posting for you, that phone brings the chat’s new messages back to the phones around it, still sealed: the answers and the delivery ticks reach you while you’re near it. Your message shows <em>Posted for you by …</em>, and the others see <em>posted by …</em> (a stranger’s phone can’t say who it is: it can’t read the chat).</li>
         <li>On iPhone, messages pass between iPhones while Arke is open (with 🔒, Android phones keep reaching it with the screen locked). On Android, with 🔒, Arke keeps running in the background with a notification, looking for phones in low power with the screen off to save the battery.</li>
       </ul>
@@ -566,8 +567,39 @@ nav.top a:not(.home):hover, nav.top a[aria-current] { color: var(--neon); }
     </section>
 
     <!-- 09 -->
+    <section class="ch" id="plan">
+      <h2><span class="num">09</span>Family plan</h2>
+      <p class="intro">A chat can carry your family’s plan for when things go wrong: where to meet, in order, who does what, and notes. Everyone in the chat has it on their phone, so it opens with no network at all. Only the person who made the chat changes it. A family plan is free: a chat with a plan doesn’t count towards the free version’s one chat.</p>
+
+      <h3>Add a plan</h3>
+      <ol class="steps">
+        <li>New chat: ✎ → <strong>New Chat</strong>, type a name and switch on <strong>Family Plan</strong>. In the free version, once your one chat is taken, a family plan is the kind you can still make.</li>
+        <li>A chat you already have: tap the plan button (📋) at the top of the chat, or chat → ⓘ → <strong>Add a Family Plan</strong>. Only the phone that made the chat can add one; on the others the button says so.</li>
+        <li>The plan starts with three meeting points, as most civil protection guides recommend: near home, out of the neighbourhood and out of town.</li>
+      </ol>
+
+      <h3>Edit it</h3>
+      <p>In the plan, tap <strong>Edit</strong> (only on the phone that made the chat):</p>
+      <ul>
+        <li><strong>Plan Name</strong>: “Family Plan” unless you give it another.</li>
+        <li><strong>Meeting points</strong>: tap one to give it a name, a kind (near home, out of the neighbourhood, out of town), a colour (Arke’s bluish grey unless you choose another), its place — <strong>Search a place or address</strong> (needs internet), <strong>Choose on the Map</strong> (move the map under the pin) or <strong>Where I Am Now</strong> — an address and a note. Choose open ground, away from buildings and power lines. ✓ keeps the changes, ✕ leaves the point as it was. A point is grey until it has its place. On iPhone, swipe a point right to move it up, left to delete it; on Android, the ↑ and 🗑 buttons.</li>
+        <li><strong>Move on if nobody arrives</strong>: everyone goes to point 1; with this on, if nobody arrives within the minutes you set, everyone goes on to the next.</li>
+        <li><strong>Who Does What</strong>: a task for someone in the chat, or everyone — who picks up the children, who takes the emergency bag.</li>
+        <li><strong>Notes</strong>: medication, documents, where the emergency bag is.</li>
+      </ul>
+      <p>Tap <strong>Save</strong>: the plan goes to everyone in the chat over the internet and phones nearby (it’s too big for the radio and SMS). It’s signed with the identity key of the phone that made the chat, so nobody else can pass off a plan of their own. Someone who joins later gets it from any phone in the chat.</p>
+
+      <h3>On the day</h3>
+      <ul>
+        <li>The plan shows how far you are from each meeting point, and each point’s coordinates.</li>
+        <li>On the chat’s map the meeting points are balls with their number, in Arke’s bluish grey or the colour chosen for them. Tap one to see how far each person is from it, and to copy its coordinates.</li>
+        <li>While you share your location in the chat, reaching a meeting point (within 150 m) sends “📍 Arrived at point 1: …” to the chat by itself, with where you are: over the internet if there is, otherwise the radio, otherwise phones nearby. Again only after you’ve been more than 300 m away from it.</li>
+      </ul>
+    </section>
+
+    <!-- 10 -->
     <section class="ch" id="radio">
-      <h2><span class="num">09</span>Meshtastic radio</h2>
+      <h2><span class="num">10</span>Meshtastic radio</h2>
       <div class="pair">
         <div>
           <p class="intro">A <a href="https://meshtastic.org">Meshtastic</a> radio is a small, cheap LoRa radio that sends messages kilometres with no phone network, passing them from radio to radio.</p>
@@ -599,9 +631,9 @@ nav.top a:not(.home):hover, nav.top a[aria-current] { color: var(--neon); }
       </div>
     </section>
 
-    <!-- 10 -->
+    <!-- 11 -->
     <section class="ch" id="internet">
-      <h2><span class="num">10</span>Internet relay</h2>
+      <h2><span class="num">11</span>Internet relay</h2>
       <div class="pair">
         <div>
           <p class="intro">Over Wi-Fi or mobile data, messages go through an <strong>ntfy</strong> relay server: the NeedToApp server unless you choose another.</p>
@@ -621,13 +653,13 @@ nav.top a:not(.home):hover, nav.top a[aria-current] { color: var(--neon); }
       </div>
     </section>
 
-    <!-- 11 -->
+    <!-- 12 -->
     <section class="ch" id="full">
-      <h2><span class="num">11</span>Full Version</h2>
+      <h2><span class="num">12</span>Full Version</h2>
       <div class="pair">
         <div>
           <p class="intro">Arke is free for one chat, with no limit on people or messages. The <strong>Full Version</strong>, one payment and no subscription, gives you as many chats as you like.</p>
-          <p>It’s offered when you start or join a second chat, and in <strong>⚙︎ Settings → Full Version</strong>. On another phone with the same Apple or Google account, tap <strong>Restore Purchase</strong>. Radio chats don’t count towards the limit.</p>
+          <p>It’s offered when you start or join a second chat, and in <strong>⚙︎ Settings → Full Version</strong>. On another phone with the same Apple or Google account, tap <strong>Restore Purchase</strong>. Radio chats and chats with a family plan don’t count towards the limit.</p>
         </div>
         <figure>
           <img src="img/unlock.jpg" alt="Arke Full Version: unlimited chats, one payment, Restore Purchase" loading="lazy">
@@ -636,9 +668,9 @@ nav.top a:not(.home):hover, nav.top a[aria-current] { color: var(--neon); }
       </div>
     </section>
 
-    <!-- 12 -->
+    <!-- 13 -->
     <section class="ch" id="trouble">
-      <h2><span class="num">12</span>Troubleshooting</h2>
+      <h2><span class="num">13</span>Troubleshooting</h2>
       <div class="table-wrap">
         <table>
           <thead><tr><th>Problem</th><th>Try this</th></tr></thead>
@@ -658,15 +690,15 @@ nav.top a:not(.home):hover, nav.top a[aria-current] { color: var(--neon); }
             <tr><td>The radio links, then drops after about half a minute</td><td>Its power saving is on: turn it off in the Meshtastic app (Power → Power saving). A full node list (hundreds of radios, often from MQTT) also makes linking slow: reset the NodeDB.</td></tr>
             <tr><td>Arke closed unexpectedly (Android)</td><td>Next time it opens, Arke offers to send a report by email: it holds only what went wrong, the Arke version and the phone model.</td></tr>
             <tr><td>The radio doesn’t send encrypted chats</td><td>It may be in licensed (amateur radio) mode: turn that off in the Meshtastic app.</td></tr>
-            <tr><td>Can’t start a second chat</td><td>The free version has one chat: see chapter 11.</td></tr>
+            <tr><td>Can’t start a second chat</td><td>The free version has one chat: see chapter 12.</td></tr>
           </tbody>
         </table>
       </div>
     </section>
 
-    <!-- 13 -->
+    <!-- 14 -->
     <section class="ch" id="reference">
-      <h2><span class="num">13</span>Quick reference</h2>
+      <h2><span class="num">14</span>Quick reference</h2>
       <div class="table-wrap">
         <table>
           <thead><tr><th>To…</th><th>Do this</th></tr></thead>
@@ -695,16 +727,19 @@ nav.top a:not(.home):hover, nav.top a[aria-current] { color: var(--neon); }
             <tr><td>Link a Meshtastic radio</td><td>⚙︎ Settings → Meshtastic Radio → Search for Radios</td></tr>
             <tr><td>Put a chat on another relay server</td><td>✎ → New Chat → Internet Relay → Edit (the default for new chats: ⚙︎ Settings → Internet Relay)</td></tr>
             <tr><td>Switch phones nearby or the radio on (or any network off)</td><td>Tap the network icons → touch and hold a network → ✓</td></tr>
-            <tr><td>Delete a chat</td><td>Chat → ⓘ → Delete Chat</td></tr>
+            <tr><td>Rename a chat (if you made it; everyone sees the new name)</td><td>Touch and hold the chat in the list → Rename</td></tr>
+            <tr><td>Make a family plan</td><td>✎ → New Chat → Family Plan, or the plan button (📋) in a chat you made</td></tr>
+            <tr><td>Change the plan (if you made the chat)</td><td>Chat → 📋 → Edit</td></tr>
+            <tr><td>Delete a chat</td><td>Chat → ⓘ → Delete Chat, or touch and hold it in the list</td></tr>
           </tbody>
         </table>
       </div>
       <p>Arke has no account, no ads and no tracking. Keys and messages stay on your phone. Messages leave it only sealed, and only on their way to the people in your chats. The internet relay keeps sealed messages for up to 48 hours so phones that were offline catch up; it can’t read them. Privacy policy: <a href="https://arke-app.github.io/privacy/">arke-app.github.io/privacy</a>.</p>
     </section>
 
-    <!-- 14 -->
+    <!-- 15 -->
     <section class="ch" id="legal">
-      <h2><span class="num">14</span>Safety and legal</h2>
+      <h2><span class="num">15</span>Safety and legal</h2>
       <div class="pair">
         <div>
           <p><strong>Not an emergency service.</strong> Arke doesn't replace emergency services. If you or someone else is in danger, call 112 (or your local emergency number) whenever you can.</p>
@@ -720,9 +755,9 @@ nav.top a:not(.home):hover, nav.top a[aria-current] { color: var(--neon); }
       </div>
     </section>
 
-    <!-- 15 -->
+    <!-- 16 -->
     <section class="ch" id="safe">
-      <h2><span class="num">15</span>Staying safe</h2>
+      <h2><span class="num">16</span>Staying safe</h2>
       <p class="intro">Arke is built so that nobody but the people in a chat can read it — not us, not the relay server, not the phones and radios that carry it. Here is what that means in practice, what Arke asks your phone for and why, and how to spot a scam.</p>
 
       <h3>What we can’t see</h3>
