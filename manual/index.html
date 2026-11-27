@@ -262,22 +262,22 @@ nav.top a:not(.home):hover, nav.top a[aria-current] { color: var(--neon); }
       <h2><span class="num">02</span>Networks and tabs</h2>
       <div class="pair">
         <div>
-          <p class="intro">At the top of the chat list, <strong>Networks</strong> shows four icons, in the same order as a chat’s tabs: Internet, Nearby, SMS and Radio. Their colour says which work right now.</p>
-          <p><span class="dot ok"></span>Green: working now. <span class="dot warn"></span>Orange: waiting, for example no phones in range yet. <span class="dot off"></span>Grey: not available, for example no number in Settings for SMS. An icon that’s struck through is switched off.</p>
-          <p><strong>Each chat has four tabs</strong>, in a row just under its name: <strong>Data · Nearby · SMS · Mesh</strong>, the everyday one first, then the ones for when it’s gone. Tap one, or swipe sideways across the messages: the next tab comes in under your finger. In <strong>Data</strong>, a swipe to the right takes you back to your chats; past Mesh it springs back.</p>
+          <p class="intro">At the top of the chat list, <strong>Networks</strong> shows four icons, in the same order as a chat’s tabs: Internet, SMS, Nearby and Radio. Their colour says which work right now.</p>
+          <p><span class="dot ok"></span>Green: working now. <span class="dot warn"></span>Orange: waiting, for example no phones in range yet. <span class="dot off"></span>Grey: not available, for example no number in Settings for SMS. An icon that’s struck through is switched off: <strong>Nearby and Radio start that way</strong>, to save the battery (see below).</p>
+          <p><strong>Each chat has four tabs</strong>, in a row just under its name: <strong>Data · SMS · Nearby · Mesh</strong>, the everyday one first, then the ones for when it’s gone. Tap one, or swipe sideways across the messages: the next tab comes in under your finger. In <strong>Data</strong>, a swipe to the right takes you back to your chats; past Mesh it springs back.</p>
           <ul>
             <li><strong>Data</strong> (📶): the internet only. Text, photos, files, voice messages and your location.</li>
-            <li><strong>Nearby</strong> (📱): phones nearby, over Bluetooth and Wi-Fi, with no network at all. Text, photos, files, voice messages and your location (chapter 07).</li>
             <li><strong>SMS</strong> (💬): text messages. Send opens your messages app with the message as a sealed link. Text and your location only.</li>
+            <li><strong>Nearby</strong> (📱): phones nearby, over Bluetooth and Wi-Fi, with no network at all. Text, photos, files, voice messages and your location (chapter 07).</li>
             <li><strong>Mesh</strong> (📡): the Meshtastic radio. Short text, your location, and voice messages of up to 5 seconds (chapter 09).</li>
           </ul>
           <p>A tab shows only its own messages, and what you write in it goes only its way. Each tab keeps its own draft. When a message comes in on another tab, that tab’s icon blinks with a number until you open it. A chat opens on the tab where a new message came in; otherwise on the tab you used last. The tab the latest message from someone else came into stays brighter than the other closed ones, so you know where to answer. The map, statuses (OK, Danger, Help) and pins belong to the whole chat: they show in every tab. If a tab can’t send right now (its network off, no number for SMS, nobody else with a number, no radio linked), it says why just under the tabs. What you write in a tab stays on its network: a Nearby message doesn’t go up to the internet, and an internet one doesn’t go to phones nearby. Statuses, pins and “joined” go every way. An SMS that someone opens in Arke is passed on to the rest of the chat over the internet (chapter 06), and Mesh messages that reach a phone another way go on to its radio (chapter 09); they always show in the tab they were written in.</p>
           <p>In the chat list, each chat shows its latest message; when it’s from someone else, a small icon at the end says how it came in: 💬 SMS, internet, a phone nearby or the radio. A map icon 🗺 means it’s something for the map: a location, an area, how someone is, or a pin.</p>
           <p><strong>Sensors in the chat list.</strong> Next to a chat’s name, 📱 shows that phones nearby are on, and 📍 that you share your location in that chat. <span class="dot off"></span>Grey: only while the chat is open. <span class="dot warn"></span>Orange: kept on with 🔒, also outside the chat and with the screen locked (chapters 07 and 08). The button beside <strong>Chats</strong> does it for every chat at once: with an open grey lock none is kept on, and tapping it turns 🔒 on everywhere (phones nearby, and your location where you already share it); with an orange lock, tapping it turns 🔒 off everywhere. It never starts sharing your location in a chat where it’s off.</p>
-          <p>Tap the icons for the <strong>Networks</strong> page, with each network in words. Touch and hold a network there to switch it off or on, for example to test a single network or to save battery.</p>
+          <p>Tap the icons for the <strong>Networks</strong> page, with each network in words. <strong>Phones nearby and the Meshtastic radio start off</strong>: searching over Bluetooth costs battery. To switch one on, touch and hold it on the Networks page and confirm with ✓; its icon is no longer struck through. Touch and hold it again to switch it off, for example to test a single network. Linking a radio (chapter 09) switches the radio on by itself.</p>
         </div>
         <figure>
-          <img src="img/chats.jpg" alt="Chat list: the Networks row with Internet, Nearby, SMS and Radio icons, and the Family chat with 4 unread messages" loading="lazy">
+          <img src="img/chats.jpg" alt="Chat list: the Networks row with Internet, SMS, Nearby and Radio icons, and the Family chat with 4 unread messages" loading="lazy">
           <figcaption>Networks above your chats. The Family chat has 4 unread messages.</figcaption>
         </figure>
       </div>
@@ -507,6 +507,7 @@ nav.top a:not(.home):hover, nav.top a[aria-current] { color: var(--neon); }
     <section class="ch" id="nearby">
       <h2><span class="num">07</span>Phones nearby</h2>
       <p class="intro">Phones nearby have their own tab, <strong>Nearby</strong> (📱). Arke phones find each other over Bluetooth and Wi-Fi with no network at all: no mobile signal, no router, no internet. iPhones and Android phones reach each other over Bluetooth.</p>
+      <div class="note"><p><strong>Off to start with.</strong> Phones nearby are switched off on a new install. Tap the network icons at the top of the chat list, touch and hold <strong>Phones nearby</strong>, and confirm with ✓ (chapter 02).</p></div>
       <ul>
         <li><strong>Only while a chat is open</strong>, to save the battery: leave the chats or lock the screen and Arke stops looking for phones. Under the Nearby tab a bar shows how many phones are linked, and a <strong>🔒</strong>: tap it to keep phones nearby on for that chat, also outside it and with the screen locked (for example to carry messages for others at an event). The Nearby tab’s icon has a small lock: open and grey, or closed and orange while 🔒 is on. Bluetooth is one for all: it stays on while any chat has 🔒.</li>
         <li>What you write in the Nearby tab goes only to phones nearby; messages from the other tabs don’t go this way.</li>
@@ -576,7 +577,7 @@ nav.top a:not(.home):hover, nav.top a[aria-current] { color: var(--neon); }
             <li>If the phone asks for a PIN, it’s on the radio’s screen, or 123456 on radios without a screen.</li>
             <li>Tap <strong>Set Up for Arke</strong>: Arke sets the region for your country (you can change it), a mode and a channel for its encrypted messages.</li>
           </ol>
-          <p>When the radio is ready, the Radio icon turns green and Arke shows the radio’s own name. Arke reconnects to it whenever it’s in range. Messages written in the <strong>Mesh</strong> tab go out on it sealed, and Mesh messages that reach your phone other ways are passed on to the radio too. Other tabs’ messages stay off the radio, to save its airtime.</p>
+          <p>Linking a radio switches the radio network on (it starts off). When the radio is ready, the Radio icon turns green and Arke shows the radio’s own name. Arke reconnects to it whenever it’s in range. Messages written in the <strong>Mesh</strong> tab go out on it sealed, and Mesh messages that reach your phone other ways are passed on to the radio too. Other tabs’ messages stay off the radio, to save its airtime.</p>
           <h3>Voice on the radio</h3>
           <p>In the <strong>Mesh</strong> tab, with the box empty, tap <strong>🎤</strong> and speak: up to <strong>5 seconds</strong>, enough for “We’re at the school gym, Rui is hurt.” Tap <strong>↑</strong> to send it.</p>
           <ul>
@@ -646,13 +647,14 @@ nav.top a:not(.home):hover, nav.top a[aria-current] { color: var(--neon); }
             <tr><td>The SMS tab says nobody else has a number</td><td>SMS needs at least one more person in the chat with their number in Settings (or numbers in chat info). Ask them to put it in.</td></tr>
             <tr><td>The SMS goes to nobody</td><td>The others haven’t put their number in Settings yet, or haven’t been heard since. Ask them to put it in ⚙︎ Settings → Your Phone Number.</td></tr>
             <tr><td>Tapping an SMS link opens the browser</td><td>Tap <strong>Open in Arke</strong> on the page. Make sure Arke is installed on that phone.</td></tr>
-            <tr><td>No Arke phones in range</td><td>Both phones need a chat open (or 🔒 on the Nearby tab), Bluetooth on, and Local Network (iPhone) or Nearby devices (Android) allowed.</td></tr>
+            <tr><td>Nearby icon struck through</td><td>Phones nearby start off. Tap the network icons → touch and hold Phones nearby → ✓.</td></tr>
+            <tr><td>No Arke phones in range</td><td>Phones nearby switched on in Networks on both phones; both need a chat open (or 🔒 on the Nearby tab), Bluetooth on, and Local Network (iPhone) or Nearby devices (Android) allowed.</td></tr>
             <tr><td>The GPS or Bluetooth stops when I leave the chat</td><td>That’s to save the battery. Tap 🔒 (Share My Location on the map, or the Nearby tab) to keep it on.</td></tr>
             <tr><td>“This message is for a chat you’re not in”</td><td>The SMS link belongs to a chat you haven’t joined. Ask for an invite.</td></tr>
             <tr><td>Safety codes don’t match</td><td>You’re in different chats. Join again from the right QR code.</td></tr>
             <tr><td>Where you are isn’t known</td><td>Allow Location for Arke in the phone’s settings, and go where the sky is in view: indoors the GPS may not find you within 20 seconds. You can always put a pin somewhere else by moving the map.</td></tr>
             <tr><td>Relay not answering</td><td>Check the server in ⚙︎ Settings → Internet Relay, or tap Use the NeedToApp server. Messages wait and go out later.</td></tr>
-            <tr><td>Radio stays on “Looking for…”, or isn’t found</td><td>Switch the radio on and bring it close. It may be linked to another app (Meshtastic, MeetPoint) or phone: unlink it there. If needed, unlink and link the radio again in Arke.</td></tr>
+            <tr><td>Radio stays on “Looking for…”, or isn’t found</td><td>Switch the radio on and bring it close. A radio talks to one app at a time: if the list shows it as <strong>In use by another app on this phone</strong>, unlink it there first (MeetPoint, Meshtastic). If another phone holds it, it doesn’t show at all: close the app on that phone. If needed, unlink and link the radio again in Arke.</td></tr>
             <tr><td>The radio links, then drops after about half a minute</td><td>Its power saving is on: turn it off in the Meshtastic app (Power → Power saving). A full node list (hundreds of radios, often from MQTT) also makes linking slow: reset the NodeDB.</td></tr>
             <tr><td>Arke closed unexpectedly (Android)</td><td>Next time it opens, Arke offers to send a report by email: it holds only what went wrong, the Arke version and the phone model.</td></tr>
             <tr><td>The radio doesn’t send encrypted chats</td><td>It may be in licensed (amateur radio) mode: turn that off in the Meshtastic app.</td></tr>
@@ -677,7 +679,7 @@ nav.top a:not(.home):hover, nav.top a[aria-current] { color: var(--neon); }
             <tr><td>Join a chat</td><td>✎ → Join a Chat → Scan QR Code, or tap the invite link</td></tr>
             <tr><td>Join from copied text</td><td>✎ → Join a Chat → Paste</td></tr>
             <tr><td>Send</td><td>Type → arrow</td></tr>
-            <tr><td>Choose how a message goes</td><td>The tabs under the chat’s name: Data, Nearby, SMS or Mesh (or swipe sideways; from Data, swipe right to go back)</td></tr>
+            <tr><td>Choose how a message goes</td><td>The tabs under the chat’s name: Data, SMS, Nearby or Mesh (or swipe sideways; from Data, swipe right to go back)</td></tr>
             <tr><td>Mention someone</td><td>Type @ and pick them</td></tr>
             <tr><td>Keep phones nearby on outside the chat</td><td>Nearby tab → 🔒</td></tr>
             <tr><td>Keep sharing your location outside the chat</td><td>Map → round button → 🔒 beside Share My Location</td></tr>
@@ -692,7 +694,7 @@ nav.top a:not(.home):hover, nav.top a[aria-current] { color: var(--neon); }
             <tr><td>Your number for SMS</td><td>⚙︎ Settings → Your Phone Number</td></tr>
             <tr><td>Link a Meshtastic radio</td><td>⚙︎ Settings → Meshtastic Radio → Search for Radios</td></tr>
             <tr><td>Put a chat on another relay server</td><td>✎ → New Chat → Internet Relay → Edit (the default for new chats: ⚙︎ Settings → Internet Relay)</td></tr>
-            <tr><td>Switch a network off</td><td>Tap the network icons → touch and hold a network</td></tr>
+            <tr><td>Switch phones nearby or the radio on (or any network off)</td><td>Tap the network icons → touch and hold a network → ✓</td></tr>
             <tr><td>Delete a chat</td><td>Chat → ⓘ → Delete Chat</td></tr>
           </tbody>
         </table>
